@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e9e4ff, #f8eaff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(91, 67, 160, 0.12);
+}
+
+h1 {
+    text-align: center;
+    color: #493581;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+p {
+    text-align: center;
+    color: #9990ad;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #e5def5;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+input[type="text"]:focus {
+    border-color: #8b6bd6;
+    box-shadow: 0 0 0 3px rgba(139, 107, 214, 0.1);
+}
+
+button {
+    padding: 12px 18px;
+    background: #7654c5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #5e3fa9;
+    transform: translateY(-1px);
+}
+
+.task-summary {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0 18px;
+    padding: 12px;
+    background: #f5f1ff;
+    border-radius: 10px;
+    color: #7054a9;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    background: #faf9fd;
+    border: 1px solid #f0ecf7;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    color: #514765;
+    font-size: 13px;
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+li.completed {
+    background: #f0faf4;
+    border-color: #d9f0e1;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: #9aa99f;
+}
+
+.delete-btn {
+    background: #ffe9ed;
+    color: #d64c65;
+    padding: 7px 11px;
+    font-size: 11px;
+}
+
+.delete-btn:hover {
+    background: #ffd6de;
+    color: #c03952;
+}
